@@ -26,7 +26,7 @@ from pathlib import Path
 from typing import Dict, List, Tuple
 
 
-CENT = Decimal("0.01")  # one ticket = 0.01 CHIPS (1 «cent»)
+CENT = Decimal("0.01")  # one ticket = 0.01 USDT (1 «cent»)
 
 
 # ---------------------------------------------------------------------------
